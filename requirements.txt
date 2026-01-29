@@ -1,0 +1,12 @@
+streamlit
+matplotlib
+numpy
+pandas
+scipy
+seaborn
+plotly
+openpyxl
+BytesIO
+zipfile
+re
+
