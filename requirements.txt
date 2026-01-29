@@ -6,7 +6,4 @@ scipy
 seaborn
 plotly
 openpyxl
-BytesIO
-zipfile
-re
 
